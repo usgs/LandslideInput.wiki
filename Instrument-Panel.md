@@ -1,0 +1,1 @@
+The instrument panel lets users manage the inventory of instruments available to digitizer configurations. Like the campbell configuration, they are also epochized to handle a number of cases, such as an instrument needing to be recalibrated as it ages or is moved from one location to another. 
