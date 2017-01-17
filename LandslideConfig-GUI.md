@@ -1,0 +1,1 @@
+The LandslideConfig GUI contains all of the configuration and maintenance tools to ensure proper use of the data parser. 
