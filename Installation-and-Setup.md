@@ -1,4 +1,4 @@
-This is a brief guide to downloading LandslideInput, getting it setup on your machine, doing a basic configuration, and running the parser.
+This is a brief guide to downloading LandslideInput (LSI), getting it setup on your machine, doing a basic configuration, and testing the parser.
 
 #Downloading
 If you aren’t planning to work on development of LandslideInput, the best way to get the software is to acquire the most recent zipped distribution. This file is named like YYYYMMDD_LSI.zip.
@@ -8,13 +8,13 @@ Unzip the compressed directory and place it in any location on your machine. The
 
 You will also need a recent version of the Java Runtime Environment (1.8 or later is recommended). You can check if have Java on your machine by entering 'java -version' into the command line. If not, it is [freely distributed](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) by Oracle.
 
-Load the blank SQL Schema included in the zip file.
+If you are installing a new LSI system, you will also need to create the relevant MySQL databases and load the necessary schema. 
 
 #Test Software
-To run LandslideInput you will first need to navigate to the LSI directory. Then list the contents of the directory to ensure that LandslideInput.jar is present('ls' for Mac/Unix and 'dir' for Windows). This .jar file contains the GUI and parser code while all dependencies are kept in the /lib directory. 
+To run LSI you will first need to [open the terminal](https://github.com/usgs/LandslideInput/wiki/FAQ) and navigate to your /LSI/ directory. Next, list the contents of the directory to ensure that 'LandslideInput.jar' is present ('ls' for Mac/Unix and 'dir' for Windows). This .jar file contains the GUI and parser code while all dependencies are kept in the /lib/ directory. 
 
-Open the GUI by entering this statement in the command line:
-'java -cp LandslideInput.jar gov.usgs.landslides.gui.LandslideConfig'
+Open the configuration GUI by entering this statement in the terminal:
+`'java -cp LandslideInput.jar gov.usgs.landslides.gui.LandslideConfig'`
 
 If an error message is reported in the command line or the window does not appear, see the troubleshooting section of this wiki for help.
 
