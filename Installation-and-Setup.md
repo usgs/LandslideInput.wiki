@@ -27,7 +27,7 @@ Additionally, a shortcut can be made to start the configuration GUI.
 For Windows:
 Create a shortcut by [making a batch file](http://www.makeuseof.com/tag/write-simple-batch-bat-file/) that contains something like the following two lines:
 
-`cd {DRIVE:\the\full\path\to\YYYYMMDD_LSI\}`
+`cd DRIVE:\the\full\path\to\YYYYMMDD_LSI\`
 
 `java -cp LandslideInput.jar gov.usgs.landslides.gui.LandslideConfig`
 
@@ -35,6 +35,23 @@ For Unix/Macs:
 Create a shell script with the same commands as the Windows instructions. Then copy this file while adding the extension '.command'. This makes the shell script run when the LSI.sh.command file is double clicked. The new .command file can be moved anywhere and renamed. 
 
 #Configuration
-Open the configuration GUI through the terminal or by using the LSI shortcut if you made one. The landing area is a login panel. You will need to login here using valid credentials for the MySQL server where the configuration entries are being stored. After typing in your correct username and password, hitting the tab key will take you to the configuration panels.
+Open the configuration GUI through the terminal or by using the LSI shortcut if you made one. The landing area is a login panel. To proceed, you will need valid credentials for the MySQL server where the configuration entries are being stored. After typing in your correct username and password, hitting the tab key will take you to the configuration panels.
 
-All configuration will be done within the landslide tab. It is recommended to configure calculations, instruments, then campbell. This order helps because Instruments rely on calculations and campbells rely on instruments. 
+After logging in, you will start in the Landslide, Campbell Config tab. This panel lets the user select any digitizer configurations present in the MySQL database. The other tabs operate similarly, letting the user select an entry and view the populated fields.
+
+All parser configuration will be done within the landslide main tab. It is recommended to configure in the order of [calculations](https://github.com/usgs/LandslideInput/wiki/Calculations-Panel), [instruments](https://github.com/usgs/LandslideInput/wiki/Instrument-Panel), and then [campbell config](https://github.com/usgs/LandslideInput/wiki/Campbell-Config)(see links for more info). This makes things easier because instruments rely on calculations and campbells rely on instruments.
+
+#Parser Testing
+The parser operates by looking at each entry in campbell config and reading the associated LoggerNet file to find new data. The parser will not work as intended if there are errors in the configuration, so it is important to spend time ensuring that all calculation, instrument, and digitizer configurations have been entered properly. 
+
+To run the parser simply navigate to the .../YYYYMMDD_LSI/ directory and run the following:
+
+`java -jar LandslideInput.jar`
+
+If the configuration is valid, the program will dump parsed data into the directory defined within the landslide.prop file. Otherwise some kind of error message will display (see [troubleshooting](https://github.com/usgs/LandslideInput/wiki/Troubleshooting)). 
+
+Arguments for the parser?
+-test
+-rebuild
+-sname
+
