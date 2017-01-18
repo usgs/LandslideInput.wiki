@@ -9,16 +9,21 @@ The basic user of LSI should not add calculation entries. The actual computation
 The following is a list of equations currently hardwired into the program. They should all be added during initial setup if not already present. For all calculations, the raw value is used so that scaling to integer occurs after computation. In all cases of a derived calculation, the 'd' constants are extracted from the configuration of the instrument corresponding to the x1 variable.
 
 ##Static
+`y = x`
+
 This calculation indicates that there is no conversion or calibration associated with an instrument. The parser will read and return the raw value for scaling. 
 
 ##Linear
 `y = c0 + c1*x`
+
 This is simply a linear conversion. 
 
 ##Quadratic
 `y = c0 + c1*x + c2*x*x`
+
 This is simply conversion using a second degree polynomial.
 
 ##&TemperatureIntegrated
 `y = d0 + d1*x1 + d2*x2 * d3*x1*x1 + d4*x1*x2 + d5*x2*x2`
+
 This equation combines the raw measurments to two columns (x1 and x2). It is designed specifically for a VW piezometer that combines frequency and temperature measurements to determine pressure.
