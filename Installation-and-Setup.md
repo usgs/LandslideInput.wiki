@@ -14,25 +14,25 @@ If you are installing a new LSI system, you will also need to create the relevan
 To run LSI you will first need to [open the terminal](https://github.com/usgs/LandslideInput/wiki/FAQ) and navigate to your /LSI/ directory. Next, list the contents of the directory to ensure that 'LandslideInput.jar' is present ('ls' for Mac/Unix and 'dir' for Windows). This .jar file contains the GUI and parser code while all dependencies are kept in the /lib/ directory. 
 
 Open the configuration GUI by entering this statement in the terminal:
-`'java -cp LandslideInput.jar gov.usgs.landslides.gui.LandslideConfig'`
 
-If an error message is reported in the command line or the window does not appear, see the troubleshooting section of this wiki for help.
+`java -cp LandslideInput.jar gov.usgs.landslides.gui.LandslideConfig`
 
-If the orange window opens, you can close it and continue on. 
+If an error message is reported or the window does not appear, check the [troubleshooting guide](https://github.com/usgs/LandslideInput/wiki/Troubleshooting) for help.
 
-Do not test the parser at this point. It does not work unless there is a valid digitizer configuration. 
+If the orange window opens, you can close it and continue with these instructions. 
 
-##Shortcut
-Additionally a shortcut can be made to start the configuration GUI. 
+###Shortcut
+Additionally, a shortcut can be made to start the configuration GUI. 
 
 For Windows:
-Create a shortcut by making a batch file that contains the a permutation of the following two lines:
+Create a shortcut by [making a batch file](http://www.makeuseof.com/tag/write-simple-batch-bat-file/) that contains something like the following two lines:
 
-'cd {DRIVE:\the\full\path\to\LandslideInput\}'
-'java -cp LandslideInput.jar gov.usgs.landslides.gui.LandslideConfig'
+`cd {DRIVE:\the\full\path\to\YYYYMMDD_LSI\}`
+
+`java -cp LandslideInput.jar gov.usgs.landslides.gui.LandslideConfig`
 
 For Unix/Macs:
-something else
+Create a shell script with the same commands as the Windows instructions. Then copy this file while adding the extension '.command'. This makes the shell script run when the LSI.sh.command file is double clicked. The new .command file can be moved anywhere and renamed. 
 
 #Configuration
 Open the configuration GUI through the terminal or by using the LSI shortcut if you made one. The landing area is a login panel. You will need to login here using valid credentials for the MySQL server where the configuration entries are being stored. After typing in your correct username and password, hitting the tab key will take you to the configuration panels.
