@@ -1,12 +1,12 @@
 This is a brief guide to downloading LandslideInput, getting it setup on your machine, doing a basic configuration, and running the parser.
 
 #Downloading
-If you aren’t planning to work on development of LandslideInput, the best way to use the software is to download the most recent zip file from the top level of the git repository and follow these instructions for setup. This file is named YYYYMMDD_LSI.zip with the release date in the leading portion. If your organization has modified the code then you should acquire a similar distribution from your developer.
+If you aren’t planning to work on development of LandslideInput, the best way to get the software is to acquire the most recent zipped distribution. This file is named like YYYYMMDD_LSI.zip.
 
 #Setup
-Unzip the compressed directory and place it in any location desired on your machine. Copy the file ‘landslide.prop’ into your user directory. Double check that the landslide.prop file is properly formatted. If it is missing new line blank spaces, you will need to make a new prop file (see Landslide Property File).
+Unzip the compressed directory and place it in any location on your machine. Then, copy the file ‘landslide.prop’ into your [user directory](https://github.com/usgs/LandslideInput/wiki/FAQ). Double check that the landslide.prop file in your user directory is properly formatted. If it is missing new line characters or blank spaces, you will need to make a new prop file (see [The Property File](https://github.com/usgs/LandslideInput/wiki/The-Property-File)).
 
-You will also need a recent version of the Java Runtime Environment. You can check if have Java on your machine by entering 'java -version' into the command line. 
+You will also need a recent version of the Java Runtime Environment (1.8 or later is recommended). You can check if have Java on your machine by entering 'java -version' into the command line. If not, it is [freely distributed](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) by Oracle.
 
 Load the blank SQL Schema included in the zip file.
 
