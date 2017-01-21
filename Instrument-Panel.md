@@ -15,6 +15,8 @@ The serial field is also a drop down list. It will populate with all serial numb
 Creating a new serial number works in the same way as an instrument. Just type in the new serial number and hit the tab key. The remaining fields will clear if it is as new serial and the error track will prompt the user to create a new entry.
 
 #Effective
+The effective timestamp represents the date and time in which the instrument configuration becomes valid. If multiple effective times are present for an instrument-serial, it represents an epoch with an ending time at the start of the next effective. If the instrument-serial-effective has the most recent effective time, it is considered valid forever, or until a new effective time is created.
+
 The effective field is also a drop down list. It will populate with all of the effective times of the instrument-serial selected. The list is in descending order with the most recent effective time at the top and the oldest at the bottom.
 
 Creating a new effective epoch works the same as instrument and serial. However, a particular format must be used. All effectives require a full date separated by "-" and it is good practice to enter a time too. The time parsing can handle precisions down to the tenth of a second (entered like 00:00:00.0).
@@ -23,12 +25,16 @@ The user should enter effective in this format to at least hour and minute preci
 
 `YYYY-MM-DD 00:00`
 
-
 #Channel Code
+The channel code is a three letter string that uses [SEED convention](https://github.com/usgs/LandslideInput/wiki/SEED-Channel-Naming). It represents information about sampling rate and sensor type. Currently, it is grayed out in the software and not editable. Later updates should allow the user to construct channel codes through a popup window that asks questions about the instrument. 
 
 #Calculation
+The calculation drop down shows entries from the [calculations panel](https://github.com/usgs/LandslideInput/wiki/Calculations-Panel). This selection determines how the following constants (c0-c3) will be used to calibrate and convert raw measurements into engineering units. 
 
 #Scale
+The scale is used to convert the calibrated or converted engineering units into an integer. The user must run a test calculation outside of LandslideInput using the same equation and constants entered into the instrument configuration. The result is then used to determine the power of 10 that will capture the desired precision. 
+
+Entering in a power of 10 is not enforced, making it the user's responsibility.
 
 #C0-C3 Coefficients
 
