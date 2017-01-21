@@ -1,10 +1,28 @@
-The instrument panel lets users manage the inventory of instruments available to digitizer configurations. Like the campbell configuration, they are also epochized to handle a number of cases, such as an instrument needing to be recalibrated as it ages or is moved from one location to another. Each entry is also serialized to handle differing constants between the same instrument model. Each entry needs to have the serial field be non-empty, so we use the convention that a single "*" indicates that an instrument is not serialized. 
+The instrument panel lets users manage the inventory of instruments available to digitizer configurations. Like the campbell configuration, they are epochized to handle cases such as an instrument needing to be recalibrated as it ages or is moved from one location to another. Each entry is also serialized to handle differing constants between similar models. 
 
-#Instrument
+Every instrument configuration that can be selected or made using this panel corresponds to an entry in the 'instrument' table of the MySQL database. Each entry in the table is unique in instrument, serial, and effective time. Duplicate entries in the SQL table could result in problems using this panel, but the panel itself prevents the creation of duplicates.
+
+#Instrument Panel Fields
+
+##Instrument
+The instrument field is a drop down list of all Instrument entries currently in the MySQL database. Expanding the drop down list and selecting an entry will populate all fields using the the first serial alphabetically and the most recent effective time of that intrument-serial. 
+
+To create a new instrument entry, simply type in its name into the instrument field and hit the tab key. If the same name is already in use, the top entry will be selected and the fields will populate. If the name is new, the fields will be left blank and the error track at the top of the panel will highlight and inform the user that a new entry is being made. 
 
 #Serial
+The serial field is also a drop down list. It will populate with all serial numbers found in the MySQL database for the selected instrument. We use the convention that an "*" indicates that an instrument is unserialized.
+
+Creating a new serial number works in the same way as an instrument. Just type in the new serial number and hit the tab key. The remaining fields will clear if it is as new serial and the error track will prompt the user to create a new entry.
 
 #Effective
+The effective field is also a drop down list. It will populate with all of the effective times of the instrument-serial selected. The list is in descending order with the most recent effective time at the top and the oldest at the bottom.
+
+Creating a new effective epoch works the same as instrument and serial. However, a particular format must be used. All effectives require a full date separated by "-" and it is good practice to enter a time too. The time parsing can handle precisions down to the tenth of a second (entered like 00:00:00.0).
+
+The user should enter effective in this format to at least hour and minute precision:
+
+`YYYY-MM-DD 00:00`
+
 
 #Channel Code
 
