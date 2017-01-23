@@ -2,7 +2,7 @@ Where is my user directory?
 * On Mac/Unix, open the terminal and enter `echo $HOME`
 * On Windows, open command prompt (Windows' terminal) and enter `echo %USERPROFILE%`
 
-How do I open up my terminal?
+How do I open my terminal?
 * On a Unix, please rethink your OS choice if you can't do this.
 * On a Mac, hit Command+Space to open up spotlight search. Type in "terminal" and hit return.
 * On Windows, run a start menu search for "command prompt"
