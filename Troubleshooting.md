@@ -10,10 +10,10 @@
 
 **My panel entry is missing.**
 * You could have missed hitting the 'add/update' button when finished.
-* By mistake, you could have put it under a different top level dropdown like 'station', or 'instrument' when you were making a new serial or effective entry. 
-* You could be connected to the wrong database. Check that your prop file reads the IP address of the server where the 'landslide' MySQL database is held.
+* By mistake, you could have put it under a different top level dropdown like 'station', or 'instrument' when you were making a new serial or effective entry. Check these. 
+* You may be connected to the wrong database. Check that your prop file reads the IP address of the server where the 'landslide' MySQL database is held.
 
 **The parser returns an exception**
 * The most likely problem is an error with campbell or instrument configuration fields.
 * An Edge may not be properly setup, specifically a RawInputServer.
-* You have an instrument configuration which references a calculation that has not been hardwired.
+* You may have an instrument configuration which references a calculation which has not been hardwired.
