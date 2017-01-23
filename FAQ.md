@@ -1,5 +1,3 @@
-Cover the basics.
-
 Where is my user directory?
 * On Mac/Unix, open the terminal and enter `echo $HOME`
 * On Windows, open command prompt (Windows' terminal) and enter `echo %USERPROFILE%`
