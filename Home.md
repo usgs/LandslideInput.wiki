@@ -3,9 +3,9 @@ Welcome to the LandslideInput wiki! In these pages you will find information (an
 To get started, check out the [installation and setup guide](https://github.com/usgs/LandslideInput/wiki/Installation-and-Setup).
 
 For help with the [configuration panels](https://github.com/usgs/LandslideInput/wiki/LandslideConfig-GUI):
-*[Campbell config panel](https://github.com/usgs/LandslideInput/wiki/Campbell-Config-Panel).
-*[Instrument panel](https://github.com/usgs/LandslideInput/wiki/Instrument-Panel).
-*[Calculations panel](https://github.com/usgs/LandslideInput/wiki/Calculations-Panel). 
+* [Campbell config panel](https://github.com/usgs/LandslideInput/wiki/Campbell-Config-Panel).
+* [Instrument panel](https://github.com/usgs/LandslideInput/wiki/Instrument-Panel).
+* [Calculations panel](https://github.com/usgs/LandslideInput/wiki/Calculations-Panel). 
 
 Common problems may have a solution in the [troubleshooting guide](https://github.com/usgs/LandslideInput/wiki/Troubleshooting).
 
