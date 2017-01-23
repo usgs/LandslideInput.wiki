@@ -1,7 +1,19 @@
-	Problems with the prop file
-		Missing prop file
-		Prop file contains negative starting coordinates
-	Problems with the GUI
-	Problems running the parser
-		If you get an exception related to data access (filenotfound, conversion problems, null pointers, timestamp issues, problems parsing strings, etc.) you should first check any configurations that have been recently changes for typos. A small typo in the filename or in the columnparse field of the Campbell Config is a likely source of problems. 
-	Missing calculation
+**Opening the GUI from the command line returns an exception or doesn't work**
+* Check that you have a valid installation of the Java Runtime Environement. 
+* Check that you are in the directory containing the LandslideInput.jar file.
+* Check that you did not make a typo when entering the command.
+* Check that the '/lib/' directory is also present and contains the reference .jar files.
+* Try renaming your landslide.prop file and letting it run without one. 
+
+**GUI Window appears on task/launch bar but not visible.**
+* Check the prop file for starting coordinates. These lines can simply be removed.
+
+**My panel entry is missing.**
+* You could have missed hitting the 'add/update' button when finished.
+* By mistake, you could have put it under a different top level dropdown like 'station', or 'instrument' when you were making a new serial or effective entry. 
+* You could be connected to the wrong database. Check that your prop file reads the IP address of the server where the 'landslide' MySQL database is held.
+
+**The parser returns an exception**
+* The most likely problem is an error with campbell or instrument configuration fields.
+* An Edge may not be properly setup, specifically a RawInputServer.
+* You have an instrument configuration which references a calculation that has not been hardwired.
