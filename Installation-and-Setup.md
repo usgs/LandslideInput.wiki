@@ -4,6 +4,7 @@ This is a brief guide to downloading LandslideInput (LSI), getting it setup on y
 For configuration users:
 * A machine with network connectivity.
 * The [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html). 
+* * test
 ** You can check your current version (or if you have it) by entering `java -version` in the command line.
 * Some basic familiarity with using the command line.
 * A MySQL username and password for the server where configurations are stored.
