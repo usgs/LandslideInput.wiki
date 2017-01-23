@@ -1,12 +1,27 @@
 This is a brief guide to downloading LandslideInput (LSI), getting it setup on your machine, doing a basic configuration, and testing the parser.
 
+#Requirements
+For configuration users:
+* A machine with network connectivity.
+* The [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html). 
+** You can check your current version (or if you have it) by entering `java -version` in the command line.
+* Some basic familiarity with using the command line.
+* A MySQL username and password for the server where configurations are stored.
+
+For administrative/development users:
+* A machine with network connectivity for configuration.
+* A server running [USGS's Edge software](https://github.com/usgs/edgecwb/wiki).
+* The [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html). 
+* Advanced knowledge of using the command line and secure shell.
+* An MySQL username and password with admin permissions for the server where configuration are stored. 
+* Access to the 'vdl' account of the server running the Edge node. 
+
+
 #Downloading
 If you aren’t planning to work on development of LandslideInput, the best way to get the software is to acquire the most recent zipped distribution. This file is named like YYYYMMDD_LSI.zip.
 
 #Setup
 Unzip the compressed directory and place it in any location on your machine. Then, copy the file ‘landslide.prop’ into your [user directory](https://github.com/usgs/LandslideInput/wiki/FAQ). Double check that the landslide.prop file in your user directory is properly formatted. If it is missing new line characters or blank spaces, you will need to make a new prop file (see [The Property File](https://github.com/usgs/LandslideInput/wiki/The-Property-File)).
-
-You will also need a recent version of the Java Runtime Environment (1.8 or later is recommended). You can check if have Java on your machine by entering 'java -version' into the command line. If not, it is [freely distributed](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) by Oracle.
 
 If you are installing a new LSI system, you will also need to create the relevant MySQL databases and load the necessary schema. 
 
