@@ -5,7 +5,7 @@
 * Check that the '/lib/' directory is also present and contains the reference .jar files.
 * Try renaming your landslide.prop file and letting it run without one. 
 
-**GUI Window appears on task/launch bar but not visible.**
+**The GUI app appears on task/launch bar but is not visible.**
 * Check the prop file for starting coordinates. These lines can simply be removed.
 
 **My panel entry is missing.**
