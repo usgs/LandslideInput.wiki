@@ -2,6 +2,8 @@ The instrument panel lets users manage the inventory of instruments available to
 
 Every instrument configuration that can be selected or made using this panel corresponds to an entry in the 'instrument' table of the MySQL database. Each entry in the table is unique in instrument, serial, and effective time. Duplicate entries in the SQL table could result in problems using this panel, but the panel itself prevents the creation of duplicates.
 
+![instrument panel](images/inst_screen.png)
+
 #Instrument Panel Fields
 
 ##Instrument
