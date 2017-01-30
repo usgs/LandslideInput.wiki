@@ -2,6 +2,8 @@ This panel allows a user to define a configuration for parsing LoggerNet data fi
 
 Before making a campbell config entry, it is best to populate the calculations panel and instrument panel. 
 
+![campbell config panel](images/config_screen.png)
+
 #Station
 This is a colloquial station name. It must be unique among the entries listed. Selecting a station from the dropdown will populate the effective dropdown with all the effective times for that station. Typing in a station name will search through the list for one of the same name. If one does not exist, creation of a new entry will be initiated.
 
