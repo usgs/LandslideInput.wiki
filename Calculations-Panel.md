@@ -4,6 +4,8 @@ Each calculation includes a description that shows which constants are used and 
 
 The basic user of LSI should not add calculation entries. The actual computation that a calculation references must be hardwired into the software and requires redistribution of the LandslideInput.jar file. If a user creates a new entry, a popup window will remind them that it is not functional until hardwired. 
 
+![calculation panel](images/calc_screen.png)
+
 #Hardwired Calculations
 
 The following is a list of equations currently hardwired into the program. They should all be added during initial setup if not already present. For all calculations, the raw value is used so that scaling to integer occurs after computation. In all cases of a derived calculation, the 'd' constants are extracted from the configuration of the instrument corresponding to the x1 variable.
