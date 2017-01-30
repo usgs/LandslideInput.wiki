@@ -15,3 +15,8 @@ For any other problems or questions, contact us:
 * ketchum@usgs.gov
 * hcole@usgs.gov
 
+
+## Links
+[U.S. Geological Survey (USGS)](https://www.usgs.gov/)
+[USGS Geologic Hazards Science Center](https://geohazards.usgs.gov/)
+[USGS Landslide Hazards Program](http://landslides.usgs.gov/)
